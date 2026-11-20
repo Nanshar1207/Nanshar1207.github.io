@@ -716,7 +716,7 @@
             <div class="p-5 rounded-2xl bg-[#8a182a]/5 border border-[#d4af37]/50">
               <h3 class="font-serif-royal font-bold text-2xl text-[#8a182a] mb-2">R.S.V.P.</h3>
               <p class="text-[#3d101d] text-sm sm:text-base leading-relaxed font-medium">
-                Suresh Chand, Vipin, Chanchal, Manish, Manoj and all Jain Family
+                Vipin, Chanchal, Manish, Manoj and all Jain Family
               </p>
             </div>
 
@@ -837,7 +837,7 @@
                     musicTimer = null;
                   }
                 } else if (event && (event.data === 0 && isPlayingMusic)) {
-                  try { playYouTubeMusicFromStartPoint(); } catch (e) { }
+                  try {playYouTubeMusicFromStartPoint();} catch (e) { }
                 }
               }
             }
@@ -992,7 +992,7 @@
         'rgba(252, 211, 77, 0.75)'   // Golden yellow
       ];
 
-      const particles = Array.from({ length: 38 }, (_, i) => ({
+      const particles = Array.from({length: 38}, (_, i) => ({
         x: Math.random() * cw,
         y: Math.random() * ch,
         r: 4 + Math.random() * 5.5,
@@ -1163,7 +1163,7 @@
               }
             });
           },
-          { threshold: 0.12 }
+          {threshold: 0.12}
         );
         revealEls.forEach((el) => io.observe(el));
       } else {
